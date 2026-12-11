@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="chinh">#00696B</color>
+    <color name="tren_chinh">#FFFFFF</color>
+    <color name="chinh_nhat">#CDE8E8</color>
+    <color name="tren_chinh_nhat">#002021</color>
+    <color name="canh_bao">#B3261E</color>
+    <color name="do_dung">#B3261E</color>
+    <color name="bieu_tuong_nen">#00696B</color>
+</resources>
