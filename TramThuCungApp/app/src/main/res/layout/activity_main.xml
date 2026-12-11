@@ -1,0 +1,413 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/goc"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical">
+
+    <LinearLayout
+        style="@style/Hang"
+        android:gravity="center_vertical"
+        android:paddingStart="16dp"
+        android:paddingTop="8dp"
+        android:paddingEnd="16dp"
+        android:paddingBottom="8dp">
+
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:orientation="vertical">
+
+            <TextView
+                style="@style/GiaTri"
+                android:text="@string/ten_app" />
+
+            <TextView
+                android:id="@+id/txtKetNoi"
+                style="@style/ChuPhu" />
+        </LinearLayout>
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/nutKetNoi"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="8dp"
+            android:text="@string/ket_noi" />
+    </LinearLayout>
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:paddingStart="16dp"
+            android:paddingEnd="16dp"
+            android:paddingBottom="16dp">
+
+            <com.google.android.material.card.MaterialCardView style="@style/The">
+
+                <LinearLayout style="@style/NoiDungThe">
+
+                    <TextView
+                        style="@style/TieuDe"
+                        android:text="@string/so_lieu" />
+
+                    <LinearLayout
+                        style="@style/Hang"
+                        android:layout_marginTop="0dp">
+
+                        <LinearLayout style="@style/O">
+
+                            <TextView
+                                style="@style/ChuPhu"
+                                android:text="@string/nhan_hat" />
+
+                            <TextView
+                                android:id="@+id/txtHat"
+                                style="@style/GiaTri" />
+                        </LinearLayout>
+
+                        <LinearLayout style="@style/O">
+
+                            <TextView
+                                style="@style/ChuPhu"
+                                android:text="@string/nhan_can" />
+
+                            <TextView
+                                android:id="@+id/txtCan"
+                                style="@style/GiaTri" />
+                        </LinearLayout>
+                    </LinearLayout>
+
+                    <LinearLayout
+                        style="@style/Hang"
+                        android:layout_marginTop="0dp">
+
+                        <LinearLayout style="@style/O">
+
+                            <TextView
+                                style="@style/ChuPhu"
+                                android:text="@string/nhan_nuoc" />
+
+                            <TextView
+                                android:id="@+id/txtNuoc"
+                                style="@style/GiaTri" />
+                        </LinearLayout>
+
+                        <LinearLayout style="@style/O">
+
+                            <TextView
+                                style="@style/ChuPhu"
+                                android:text="@string/nhan_khay" />
+
+                            <TextView
+                                android:id="@+id/txtKhay"
+                                style="@style/GiaTri" />
+                        </LinearLayout>
+                    </LinearLayout>
+
+                    <LinearLayout
+                        style="@style/Hang"
+                        android:layout_marginTop="0dp">
+
+                        <LinearLayout style="@style/O">
+
+                            <TextView
+                                style="@style/ChuPhu"
+                                android:text="@string/nhan_bom" />
+
+                            <TextView
+                                android:id="@+id/txtBom"
+                                style="@style/GiaTri" />
+                        </LinearLayout>
+
+                        <LinearLayout style="@style/O">
+
+                            <TextView
+                                style="@style/ChuPhu"
+                                android:text="@string/nhan_cua" />
+
+                            <TextView
+                                android:id="@+id/txtCua"
+                                style="@style/GiaTri" />
+                        </LinearLayout>
+                    </LinearLayout>
+
+                    <LinearLayout
+                        style="@style/Hang"
+                        android:layout_marginTop="12dp">
+
+                        <com.google.android.material.button.MaterialButton
+                            android:id="@+id/nutCapNhat"
+                            style="@style/NutHang"
+                            android:text="@string/cap_nhat" />
+                    </LinearLayout>
+                </LinearLayout>
+            </com.google.android.material.card.MaterialCardView>
+
+            <com.google.android.material.card.MaterialCardView style="@style/The">
+
+                <LinearLayout style="@style/NoiDungThe">
+
+                    <TextView
+                        style="@style/TieuDe"
+                        android:text="@string/cho_an" />
+
+                    <TextView
+                        android:id="@+id/txtGiuCua"
+                        style="@style/ChuPhu"
+                        android:layout_marginTop="8dp" />
+
+                    <com.google.android.material.slider.Slider
+                        android:id="@+id/thanhChoAn"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:contentDescription="@string/cho_an"
+                        android:stepSize="1"
+                        android:value="1"
+                        android:valueFrom="1"
+                        android:valueTo="10" />
+
+                    <com.google.android.material.button.MaterialButton
+                        android:id="@+id/nutChoAn"
+                        style="@style/NutChinh"
+                        android:text="@string/cho_an" />
+
+                    <TextView
+                        android:id="@+id/txtLanTruoc"
+                        style="@style/ChuPhu"
+                        android:layout_marginTop="8dp" />
+                </LinearLayout>
+            </com.google.android.material.card.MaterialCardView>
+
+            <com.google.android.material.card.MaterialCardView style="@style/The">
+
+                <LinearLayout style="@style/NoiDungThe">
+
+                    <TextView
+                        style="@style/TieuDe"
+                        android:text="@string/bom_nuoc" />
+
+                    <TextView
+                        android:id="@+id/txtThoiGianBom"
+                        style="@style/ChuPhu"
+                        android:layout_marginTop="8dp" />
+
+                    <com.google.android.material.slider.Slider
+                        android:id="@+id/thanhBom"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:contentDescription="@string/bom_nuoc"
+                        android:stepSize="1"
+                        android:value="3"
+                        android:valueFrom="1"
+                        android:valueTo="10" />
+
+                    <com.google.android.material.button.MaterialButton
+                        android:id="@+id/nutBom"
+                        style="@style/NutChinh"
+                        android:text="@string/bom_nuoc" />
+
+                    <com.google.android.material.materialswitch.MaterialSwitch
+                        android:id="@+id/congTacTuBom"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="8dp"
+                        android:minHeight="48dp"
+                        android:text="@string/tu_bom" />
+
+                    <LinearLayout
+                        style="@style/Hang"
+                        android:layout_marginTop="8dp">
+
+                        <com.google.android.material.button.MaterialButton
+                            android:id="@+id/nutMoKhoaBom"
+                            style="@style/NutHang"
+                            android:text="@string/mo_khoa_bom" />
+                    </LinearLayout>
+                </LinearLayout>
+            </com.google.android.material.card.MaterialCardView>
+
+            <com.google.android.material.card.MaterialCardView style="@style/The">
+
+                <LinearLayout style="@style/NoiDungThe">
+
+                    <TextView
+                        style="@style/TieuDe"
+                        android:text="@string/cua_dong_co" />
+
+                    <LinearLayout
+                        style="@style/Hang"
+                        android:layout_marginTop="8dp">
+
+                        <com.google.android.material.button.MaterialButton
+                            android:id="@+id/nutMoCua"
+                            style="@style/NutHang"
+                            android:text="@string/mo_cua" />
+
+                        <com.google.android.material.button.MaterialButton
+                            android:id="@+id/nutDongCua"
+                            style="@style/NutHang"
+                            android:text="@string/dong_cua" />
+
+                        <com.google.android.material.button.MaterialButton
+                            android:id="@+id/nutGoKet"
+                            style="@style/NutHang"
+                            android:text="@string/go_ket" />
+                    </LinearLayout>
+
+                    <LinearLayout
+                        style="@style/Hang"
+                        android:layout_marginTop="8dp">
+
+                        <com.google.android.material.button.MaterialButton
+                            android:id="@+id/nutQuayNghich"
+                            style="@style/NutHang"
+                            android:text="@string/quay_nghich" />
+
+                        <com.google.android.material.button.MaterialButton
+                            android:id="@+id/nutQuayThuan"
+                            style="@style/NutHang"
+                            android:text="@string/quay_thuan" />
+                    </LinearLayout>
+
+                    <TextView
+                        style="@style/ChuPhu"
+                        android:layout_marginTop="8dp"
+                        android:text="@string/luu_y_quay" />
+                </LinearLayout>
+            </com.google.android.material.card.MaterialCardView>
+
+            <com.google.android.material.card.MaterialCardView style="@style/The">
+
+                <LinearLayout style="@style/NoiDungThe">
+
+                    <TextView
+                        style="@style/TieuDe"
+                        android:text="@string/can" />
+
+                    <LinearLayout
+                        style="@style/Hang"
+                        android:layout_marginTop="8dp">
+
+                        <com.google.android.material.button.MaterialButton
+                            android:id="@+id/nutTruBi"
+                            style="@style/NutHang"
+                            android:text="@string/tru_bi" />
+
+                        <com.google.android.material.button.MaterialButton
+                            android:id="@+id/nutHieuChuan"
+                            style="@style/NutHang"
+                            android:text="@string/hieu_chuan" />
+                    </LinearLayout>
+                </LinearLayout>
+            </com.google.android.material.card.MaterialCardView>
+
+            <com.google.android.material.card.MaterialCardView style="@style/The">
+
+                <LinearLayout style="@style/NoiDungThe">
+
+                    <TextView
+                        style="@style/TieuDe"
+                        android:text="@string/dong_ho_coi" />
+
+                    <TextView
+                        android:id="@+id/txtDongHo"
+                        style="@style/ChuPhu"
+                        android:layout_marginTop="8dp" />
+
+                    <LinearLayout
+                        style="@style/Hang"
+                        android:layout_marginTop="8dp">
+
+                        <com.google.android.material.button.MaterialButton
+                            android:id="@+id/nutXemGio"
+                            style="@style/NutHang"
+                            android:text="@string/xem_gio" />
+
+                        <com.google.android.material.button.MaterialButton
+                            android:id="@+id/nutDongBoGio"
+                            style="@style/NutHang"
+                            android:text="@string/dong_bo_gio" />
+                    </LinearLayout>
+
+                    <LinearLayout
+                        style="@style/Hang"
+                        android:layout_marginTop="8dp">
+
+                        <com.google.android.material.button.MaterialButton
+                            android:id="@+id/nutNhietDo"
+                            style="@style/NutHang"
+                            android:text="@string/xem_nhiet_do" />
+
+                        <com.google.android.material.button.MaterialButton
+                            android:id="@+id/nutCoi"
+                            style="@style/NutHang"
+                            android:text="@string/thu_coi" />
+                    </LinearLayout>
+                </LinearLayout>
+            </com.google.android.material.card.MaterialCardView>
+
+            <com.google.android.material.card.MaterialCardView style="@style/The">
+
+                <LinearLayout style="@style/NoiDungThe">
+
+                    <TextView
+                        style="@style/TieuDe"
+                        android:text="@string/nhat_ky" />
+
+                    <LinearLayout
+                        style="@style/Hang"
+                        android:layout_marginTop="8dp"
+                        android:gravity="center_vertical">
+
+                        <EditText
+                            android:id="@+id/oLenh"
+                            android:layout_width="0dp"
+                            android:layout_height="wrap_content"
+                            android:layout_weight="1"
+                            android:hint="@string/go_lenh"
+                            android:imeOptions="actionSend"
+                            android:importantForAutofill="no"
+                            android:inputType="textCapCharacters|textNoSuggestions"
+                            android:maxLength="30"
+                            android:minHeight="48dp" />
+
+                        <com.google.android.material.button.MaterialButton
+                            android:id="@+id/nutGui"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_marginStart="8dp"
+                            android:text="@string/gui" />
+                    </LinearLayout>
+
+                    <TextView
+                        android:id="@+id/txtNhatKy"
+                        style="@style/ChuPhu"
+                        android:layout_marginTop="8dp"
+                        android:textAppearance="?attr/textAppearanceBodySmall"
+                        android:textIsSelectable="true"
+                        android:typeface="monospace" />
+                </LinearLayout>
+            </com.google.android.material.card.MaterialCardView>
+        </LinearLayout>
+    </ScrollView>
+
+    <!-- Luôn nằm ở đáy màn hình để bấm được ngay -->
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/nutDung"
+        style="@style/NutChinh"
+        android:layout_marginStart="16dp"
+        android:layout_marginTop="4dp"
+        android:layout_marginEnd="16dp"
+        android:layout_marginBottom="8dp"
+        android:text="@string/dung_khan_cap"
+        android:textColor="@android:color/white"
+        app:backgroundTint="@color/nen_nut_dung" />
+</LinearLayout>
