@@ -1,0 +1,28 @@
+# ===== Android / Gradle =====
+.gradle/
+build/
+local.properties
+.idea/
+*.iml
+captures/
+.externalNativeBuild/
+.cxx/
+*.apk
+*.aab
+*.keystore
+*.jks
+
+# ===== Arduino / PlatformIO =====
+.pio/
+*.hex
+*.elf
+*.bin
+
+# ===== Thông tin bí mật (nếu sau này dùng Wi-Fi / MQTT) =====
+secrets.h
+
+# ===== Hệ điều hành / trình soạn thảo =====
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/

@@ -3,7 +3,7 @@ package com.thucung.tram
 import java.time.LocalDateTime
 
 /**
- * Một câu lệnh gửi sang Arduino. Đây là toàn bộ các lệnh mà hàm xuLyLenh() trong cum2.ino hiểu.
+ * Một câu lệnh gửi sang Arduino. Đây là toàn bộ các lệnh mà hàm xuLyLenh() trong firmware TramThuCung.ino hiểu.
  */
 class Lenh private constructor(val chuoi: String) {
 
@@ -69,7 +69,7 @@ class Lenh private constructor(val chuoi: String) {
             return Lenh("QUAY ${phanTu.coerceIn(-4, 4)}")
         }
 
-        // ----- Lịch cho ăn (cum2.ino bản 17 trở lên). Trạm luôn trả về toàn bộ lịch sau mỗi lệnh -----
+        // ----- Lịch cho ăn (TramThuCung.ino bản 17 trở lên). Trạm luôn trả về toàn bộ lịch sau mỗi lệnh -----
         val XEM_LICH = Lenh("HEN")
         fun datHen(h: HenGio) = Lenh("HEN ${h.o} ${h.gio} ${h.phut} ${h.giay} ${if (h.bat) 1 else 0}")
         fun xoaHen(o: Int) = Lenh("HEN $o 0 0 0 0")

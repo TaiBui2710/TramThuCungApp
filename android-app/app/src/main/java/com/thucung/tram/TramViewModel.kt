@@ -120,7 +120,7 @@ class TramViewModel(app: Application) : AndroidViewModel(app) {
     // ---------------------- LỊCH CHO ĂN (lưu trên trạm) ----------------------
     private suspend fun docLich(): String? {
         val loi = chay(Lenh.XEM_LICH) ?: return null
-        return if ("lenh khong ro" in loi) "Trạm chưa có chức năng hẹn giờ: hãy nạp lại cum2.ino bản 17" else loi
+        return if ("lenh khong ro" in loi) "Trạm chưa có chức năng hẹn giờ: hãy nạp lại firmware TramThuCung.ino (bản 17 trở lên)" else loi
     }
 
     fun themLich(gio: Int, phut: Int, giay: Int) {
@@ -235,7 +235,7 @@ class TramViewModel(app: Application) : AndroidViewModel(app) {
         hopThu?.trySend(dong)
         TrangThaiTram.canhBao(dong)?.let(::bao)
 
-        // Phòng khi trạm còn chạy cum2.ino cũ (trước 11/12/2026): batBom() bật chân bơm TRƯỚC khi
+        // Phòng khi trạm còn chạy firmware cũ (trước 11/12/2026): batBom() bật chân bơm TRƯỚC khi
         // kiểm tra khoá nên bơm chạy không giới hạn. Gửi STOP ngay để tắt chân D3.
         if (dong.startsWith("[BOM] DANG KHOA")) {
             bao("Bơm đang bị khoá, app gửi STOP để chắc chắn bơm đã tắt")

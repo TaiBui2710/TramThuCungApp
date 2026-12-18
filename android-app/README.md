@@ -1,13 +1,13 @@
 # App điều khiển Trạm thú cưng qua HC-05
 
-App Android viết bằng Kotlin, điều khiển sketch `Documents/Arduino/cum2/cum2.ino` (bản 17).
-Hãy nạp lại `cum2.ino` một lần để có hẹn giờ cho ăn và bản sửa lỗi ngày 11/12/2026
+App Android viết bằng Kotlin, điều khiển firmware [`firmware/TramThuCung/TramThuCung.ino`](../firmware/TramThuCung/TramThuCung.ino) (bản 17 trở lên).
+Hãy nạp firmware này một lần để có hẹn giờ cho ăn và bản sửa lỗi ngày 11/12/2026
 (trước đó, ra lệnh bơm khi bơm đang bị khoá sẽ làm bơm chạy mãi không tự tắt).
 
 ## Chạy trên máy thật
 
 1. Cài Android Studio từ https://developer.android.com/studio, chọn kiểu cài **Standard** (tự tải Android SDK).
-2. **File > Open**, chọn thư mục `TramThuCungApp`, chờ Gradle Sync xong (lần đầu cần mạng).
+2. **File > Open**, chọn thư mục `android-app` trong repo, chờ Gradle Sync xong (lần đầu cần mạng).
    Nếu Studio báo thiếu SDK 36 thì bấm **Install missing SDK package**.
 3. Trên điện thoại (Android 8.0 trở lên): **Cài đặt > Giới thiệu điện thoại**, chạm **Số bản dựng** 7 lần,
    rồi vào **Tuỳ chọn nhà phát triển**, bật **Gỡ lỗi USB**. Máy Xiaomi bật thêm **Cài đặt qua USB**.
@@ -60,7 +60,7 @@ Nếu lệnh bị nhiễu (trạm trả `ERR`), app gửi lại. Nếu trạm im
 ## Hẹn giờ cho ăn
 
 Lịch lưu trong EEPROM của Arduino và chạy theo đồng hồ DS3231, nên trạm tự cho ăn mà **không cần điện thoại**.
-Cần nạp `cum2.ino` **bản 17** trở lên.
+Cần nạp `TramThuCung.ino` **bản 17** trở lên.
 
 Trong app: kết nối, bấm **Thêm giờ cho ăn**, chọn giờ rồi chọn số giây mở cửa. Mỗi giờ lặp lại hằng ngày, tắt tạm
 bằng công tắc. Khi thêm giờ, app cũng chỉnh đồng hồ của trạm theo điện thoại.
@@ -90,6 +90,6 @@ Trạm tắt bơm và **khoá** lại, từ chối mọi lệnh bơm. Kiểm tra
 |---|---|
 | Không nối được | Đèn HC-05 phải đang nháy nhanh. Ngắt app khác, hoặc bỏ ghép đôi rồi ghép lại |
 | Nối được nhưng "Trạm không phản hồi" | Kiểm tra TXD → D10, RXD ← D11 qua phân áp, GND chung, HC-05 ở 9600 baud |
-| "Trạm chưa có chức năng hẹn giờ" | Arduino còn chạy bản cũ: nạp lại `cum2.ino` bản 17 |
+| "Trạm chưa có chức năng hẹn giờ" | Arduino còn chạy bản cũ: nạp lại `TramThuCung.ino` (bản 17 trở lên) |
 | Trả về chữ lạ | Sai baud: HC-05 phải là 9600 |
 | Không thấy số liệu tự nhảy | Kiểm tra dây STATE → A3, hoặc gõ lệnh `XEM` để bật lại |

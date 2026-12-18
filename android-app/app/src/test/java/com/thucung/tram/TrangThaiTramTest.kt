@@ -6,7 +6,7 @@ import org.junit.Assert.assertNull
 import org.junit.Assert.assertTrue
 import org.junit.Test
 
-/** Các dòng mẫu lấy đúng theo định dạng in ra trong cum2.ino (bản 17). */
+/** Các dòng mẫu lấy đúng theo định dạng in ra trong TramThuCung.ino (bản 17). */
 class TrangThaiTramTest {
     private fun doc(vararg dong: String) = dong.fold(TrangThaiTram()) { t, d -> t.capNhat(d) }
 

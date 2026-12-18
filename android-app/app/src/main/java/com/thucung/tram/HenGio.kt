@@ -11,7 +11,7 @@ data class HenGio(val o: Int, val gio: Int, val phut: Int, val giay: Int, val ba
     val chuGio: String get() = String.format(Locale.ROOT, "%02d:%02d", gio, phut)
 
     companion object {
-        /** Bằng SO_HEN trong cum2.ino. */
+        /** Bằng SO_HEN trong TramThuCung.ino. */
         const val TOI_DA = 6
 
         private val DONG = Regex("""^\[HEN\] (\d+) (\d+):(\d+) (\d+) s (BAT|TAT)$""")

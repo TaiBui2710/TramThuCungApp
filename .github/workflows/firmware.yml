@@ -1,0 +1,33 @@
+# Tự động biên dịch firmware Arduino mỗi khi push code lên GitHub
+name: Build firmware
+
+on:
+  push:
+    paths:
+      - "firmware/**"
+      - ".github/workflows/firmware.yml"
+  pull_request:
+    paths:
+      - "firmware/**"
+  workflow_dispatch:
+
+jobs:
+  compile:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: arduino/compile-sketches@v1
+        with:
+          fqbn: arduino:avr:uno
+          sketch-paths: |
+            - firmware/TramThuCung
+            - firmware/test_sketches/cum1_nut_coi
+            - firmware/test_sketches/cum3_test_gop
+          libraries: |
+            - name: HX711 Arduino Library
+            - name: RTClib
+            - name: Adafruit BusIO
+            - name: LiquidCrystal I2C
+            - name: Stepper
+          enable-warnings-report: true
